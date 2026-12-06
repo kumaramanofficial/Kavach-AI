@@ -1,0 +1,6 @@
+{
+  "name": "Clearcheck",
+  "description": "AI-powered digital scam assessment workbench for analyzing phishing messages, fraudulent websites, fake offers, suspicious emails, and social-engineering attempts with clear explanations and actionable safety guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
